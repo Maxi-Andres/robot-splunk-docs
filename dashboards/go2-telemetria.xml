@@ -632,7 +632,7 @@
     <panel>
       <title>Temperatura y señal LTE</title>
       <chart>
-        <search><query>index=te_agents (sourcetype="silk:router:env" OR sourcetype="silk:router:cellular") | timechart span=5m avg(temp_c) as "Temp TS1 (C)" avg(rssi_dbm) as "RSSI LTE (dBm)"</query><earliest>$tr.earliest$</earliest><latest>$tr.latest$</latest><refresh>60s</refresh><refreshType>delay</refreshType></search>
+        <search><query>index=te_agents ((sourcetype="silk:router:env" sensor="Temp: TS1") OR sourcetype="silk:router:cellular") | timechart span=5m avg(temp_c) as "Temp TS1 (C)" avg(rssi_dbm) as "RSSI LTE (dBm)"</query><earliest>$tr.earliest$</earliest><latest>$tr.latest$</latest><refresh>60s</refresh><refreshType>delay</refreshType></search>
         <option name="charting.chart">line</option>
         <option name="charting.axisY2.enabled">1</option>
         <option name="charting.chart.overlayFields">RSSI LTE (dBm)</option>
