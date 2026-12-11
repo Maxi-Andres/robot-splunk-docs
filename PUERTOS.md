@@ -59,6 +59,12 @@ Si vas a marcar tráfico, es esto y nada más. El resto es local a cada lado.
 | 8890 / 8892 | udp | SRT / WebRTC ICE |
 | 8000 / 8001 / 8189 | udp | RTP / RTCP |
 
+### Solo loopback
+
+| Puerto | Proto | Servicio |
+|---|---|---|
+| 8097 | tcp | **`nvr_yolo`** (robot-video-pipeline) — Pilot le avisa si YOLO está prendido; con token, escucha en `127.0.0.1`. Publica `go2_yolo` / `g1_yolo` en mediamtx (desde 2026-12-11) |
+
 > `8890` es SRT y **no se usa**: `libsrt 1.4.0` del robot es incompatible con el SRT de
 > mediamtx, por eso el robot publica por RTMP. Está en el comentario de `mediamtx.yml`.
 
